@@ -79,6 +79,11 @@ static constexpr uint32_t V1320 = 0x13200000;
 static constexpr uint32_t V1340 = 0x13400000;
 static constexpr uint32_t V1342 = 0x13420000;
 static constexpr uint32_t V1360 = 0x13600000;
+static constexpr uint32_t V1400 = 0x14000000;
+static constexpr uint32_t V1410 = 0x14100000;
+static constexpr uint32_t V1420 = 0x14200000;
+static constexpr uint32_t V1422 = 0x14220000;
+static constexpr uint32_t V1423 = 0x14230000;
 
 
 
@@ -148,6 +153,9 @@ namespace offsets {
                 break;
             case V1340: case V1342: case V1360:
                 allprocOffset = 0x28C9E80; /* kstuff 13_40..13_60 */
+                break;
+            case V1400: case V1410: case V1420: case V1422: case V1423:
+                allprocOffset = 0x28D9EA0; /* ps5-payload-sdk 14_00..14_23 */
                 break;
             default:
                 LOG_WARN("Unsupported firmware version: 0x%x", getSystemSwVersion() & VERSION_MASK);
